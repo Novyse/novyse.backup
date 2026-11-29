@@ -1,5 +1,87 @@
 [
   {
+    "number": 367,
+    "title": "Data export",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-28T19:50:44Z",
+    "updated_at": "2026-11-28T19:51:11Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 1,
+    "body": "Export all your data in a .zip",
+    "url": "https://github.com/Novyse/novyse/issues/367",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": [
+      {
+        "id": 7244852276,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-11-28T19:51:11Z",
+        "updated_at": "2026-11-28T19:51:11Z",
+        "body": "Previously managed by mailing privacy@novyse.com",
+        "url": "https://github.com/Novyse/novyse/issues/367#issuecomment-7244852276"
+      }
+    ]
+  },
+  {
+    "number": 366,
+    "title": "Chat leave",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-28T19:49:55Z",
+    "updated_at": "2026-11-28T19:50:20Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 1,
+    "body": "Ability to leave a group,forum,channel.",
+    "url": "https://github.com/Novyse/novyse/issues/366",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": [
+      {
+        "id": 7244841611,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-11-28T19:50:20Z",
+        "updated_at": "2026-11-28T19:50:20Z",
+        "body": "Related to #363 ",
+        "url": "https://github.com/Novyse/novyse/issues/366#issuecomment-7244841611"
+      }
+    ]
+  },
+  {
     "number": 364,
     "title": "Chat pin",
     "state": "closed",
