@@ -1,5 +1,177 @@
 [
   {
+    "number": 372,
+    "title": "Global & Local Shortcuts",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-30T10:17:54Z",
+    "updated_at": "2026-11-30T10:25:36Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Introduces customizable keyboard shortcuts working both globally (system-wide, even when the app is in the background) and locally (in-app). Supports quick actions across both text chats and voice/comms channels for faster navigation and call control.",
+    "url": "https://github.com/Novyse/novyse/issues/372",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_H5Q",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_H7A",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-31"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 371,
+    "title": "Screen Share audio",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-30T10:17:08Z",
+    "updated_at": "2026-11-30T10:25:07Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Adds the ability to capture and stream audio isolated to a single application window during screen sharing, rather than broadcasting full system audio. Fully supported cross-platform across Windows, macOS, and Linux.",
+    "url": "https://github.com/Novyse/novyse/issues/371",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_H5A",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_H6A",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-31"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 370,
+    "title": "Report",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-29T14:21:35Z",
+    "updated_at": "2026-11-29T14:21:35Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Ability to report a message and/or user",
+    "url": "https://github.com/Novyse/novyse/issues/370",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 369,
+    "title": "chore(legal): add google play and some clarification",
+    "state": "closed",
+    "state_reason": null,
+    "is_pull_request": true,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-29T14:03:28Z",
+    "updated_at": "2026-11-29T14:11:38Z",
+    "closed_at": "2026-11-29T14:06:07Z",
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "We clarified how Novyse is hosted and how plugins work: the hosted service is\noperated by us, the server code is private and cannot be hosted by you or by a\nthird party, and in the future you will be able to connect only your own\nS3-compatible storage and your own LiveKit server.\n \nPlugins come from the Novyse plugin store and exchange data only inside the\nplatform, never with third parties.\n \nWe also added Google Play as a distribution channel for the Android app: Google\nprocesses installation and update data as an independent controller and does not\nreceive your messages, files or account data. The closed European ODR platform was\nreplaced with the national consumer dispute bodies.\n \nNo feature is removed and your data stays where it is.",
+    "url": "https://github.com/Novyse/novyse/pull/369",
+    "parent": null,
+    "sub_issues_summary": null,
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": null,
+    "comments": []
+  },
+  {
+    "number": 368,
+    "title": "chore(legal): add google play and some clarification",
+    "state": "closed",
+    "state_reason": null,
+    "is_pull_request": true,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-11-29T13:58:42Z",
+    "updated_at": "2026-11-29T14:11:38Z",
+    "closed_at": "2026-11-29T14:00:19Z",
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "We clarified how Novyse is hosted and how plugins work: the hosted service is operated by us, the server code is private and cannot be hosted by you or by a third party, and in the future you will be able to connect only your own S3-compatible storage and your own LiveKit server.\n\nPlugins come from the Novyse plugin store and exchange data only inside the platform, never with third parties.\n\nWe also added Google Play as a distribution channel for the Android app: Google processes installation and update data as an independent controller and does not receive your messages, files or account data. The closed European ODR platform was replaced with the national consumer dispute bodies.\n\nNo feature is removed and your data stays where it is.",
+    "url": "https://github.com/Novyse/novyse/pull/368",
+    "parent": null,
+    "sub_issues_summary": null,
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": null,
+    "comments": []
+  },
+  {
     "number": 367,
     "title": "Data export",
     "state": "open",
@@ -50,7 +222,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-28T19:49:55Z",
-    "updated_at": "2026-11-28T19:50:20Z",
+    "updated_at": "2026-11-30T10:31:29Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 1,
@@ -63,7 +235,22 @@
       "percent_completed": 0
     },
     "sub_issues": [],
-    "issue_field_values": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_O3w",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2027-01-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_O0A",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2027-01-31"
+      }
+    ],
     "issue_dependencies": {
       "blocked_by": 0,
       "total_blocked_by": 0,
@@ -140,7 +327,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-21T21:52:24Z",
-    "updated_at": "2026-11-21T21:52:24Z",
+    "updated_at": "2026-11-30T10:31:28Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 0,
@@ -153,7 +340,22 @@
       "percent_completed": 0
     },
     "sub_issues": [],
-    "issue_field_values": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_O3g",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2027-01-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_Oxg",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2027-01-31"
+      }
+    ],
     "issue_dependencies": {
       "blocked_by": 0,
       "total_blocked_by": 0,
@@ -1622,7 +1824,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-10-10T19:18:07Z",
-    "updated_at": "2026-11-02T16:44:01Z",
+    "updated_at": "2026-11-30T10:24:39Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 3,
@@ -2481,7 +2683,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-08-30T11:28:53Z",
-    "updated_at": "2026-08-30T21:38:27Z",
+    "updated_at": "2026-11-30T10:31:27Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 1,
@@ -2494,7 +2696,22 @@
       "percent_completed": 0
     },
     "sub_issues": [],
-    "issue_field_values": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_O2Q",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2027-01-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_Oww",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2027-01-31"
+      }
+    ],
     "issue_dependencies": {
       "blocked_by": 0,
       "total_blocked_by": 0,
@@ -4123,7 +4340,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-06-07T19:33:58Z",
-    "updated_at": "2026-06-07T19:50:03Z",
+    "updated_at": "2026-11-30T10:31:23Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 0,
@@ -4139,17 +4356,17 @@
     "issue_field_values": [
       {
         "issue_field_id": 30474187,
-        "node_id": "IFDV_kgDOABzoSQ",
+        "node_id": "IFDV_kgDOAT_OQw",
         "data_type": "date",
         "issue_field_name": "Start date",
-        "value": "2030-01-01"
+        "value": "2027-01-01"
       },
       {
         "issue_field_id": 30474188,
         "node_id": "IFDV_kgDOABzoVw",
         "data_type": "date",
         "issue_field_name": "Target date",
-        "value": "2030-01-01"
+        "value": "2027-01-31"
       }
     ],
     "issue_dependencies": {
@@ -5475,7 +5692,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-06-07T16:39:43Z",
-    "updated_at": "2026-07-20T08:49:32Z",
+    "updated_at": "2026-11-30T10:31:26Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 1,
@@ -5488,7 +5705,22 @@
       "percent_completed": 0
     },
     "sub_issues": [],
-    "issue_field_values": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_O0g",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2027-01-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_Ouw",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2027-01-31"
+      }
+    ],
     "issue_dependencies": {
       "blocked_by": 0,
       "total_blocked_by": 0,
@@ -5516,7 +5748,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-06-07T16:39:26Z",
-    "updated_at": "2026-07-20T08:50:05Z",
+    "updated_at": "2026-11-30T10:31:17Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 1,
@@ -5529,7 +5761,22 @@
       "percent_completed": 0
     },
     "sub_issues": [],
-    "issue_field_values": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAT_Obw",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2027-01-01"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAT_Oqg",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2027-01-31"
+      }
+    ],
     "issue_dependencies": {
       "blocked_by": 0,
       "total_blocked_by": 0,
