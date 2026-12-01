@@ -1,5 +1,323 @@
 [
   {
+    "tag_name": "v1.4.0-20261130.1",
+    "name": "Version 1.4.0-20261130.1",
+    "body": "# Novyse 1.4.0-20261130.1 - Profiles & Plugins\n\n## Features\n\n## Bug Fixes\n\n### Comms \n\n- **Context Menu Volume Slider:** Fixed the participant context menu volume slider not working in Chrome, and fixed the menu not being closable.\n- **Web Volume Range:** The full 0-200 volume range now works on the web. Previously, the browser's audio element capped at 1.0, so half of the slider had no effect. The maximum is now set per platform, and gain is applied after enabling or disabling audio.\n- **Activity Cards:** Activity tiles no longer react to participant card gestures. Double-tapping no longer pins an activity, and tapping in fullscreen no longer toggles the overlay. Plugins can still control pin, fullscreen, close and menu through their commands.\n\n### Plugin \n\n- **Native Browser Context Menu:** Disabled the native browser context menu (Reload, Save as, Inspect) so it no longer covers the app's own context menus.\n- **Plugin Bridge:** The plugin bridge now keeps answering in release builds. The WebView channel is registered immediately before navigation, and every request receives a reply even if the handler throws. This prevents activities from being stuck on a loading spinner with no error. The page probe also reports the transport, making a missing channel visible in logs.\n\n### Distribution \n\n- **Snap Package:** The `novyse-x-linux.snap` package is now built and uploaded to the Snap Store correctly.\n\n## Improvements\n\n### Comms \n\n- **Dependencies:** Updated `livekit_client` to 2.14.0 and `flutter_webrtc` to 1.6.3.\n\n### Plugin \n\n- **Dependencies:** Updated `webview_core`.\n\n## Known Issues\n\n---\n\n### Integrity Checksums\n\nBelow are the SHA-256 checksums to verify the authenticity and integrity of each file.\nFor detailed verification guides and platform instructions, see [BUILD.md](https://github.com/Novyse/novyse/blob/production/BUILD.md#verifying-release-artifacts).\n\n> **Android Official Signing Certificate SHA-256:** `AE:CC:02:60:F1:E9:79:79:81:F5:68:55:A5:AE:B9:56:88:9F:77:66:8C:7B:E2:A2:28:1A:AE:E3:B1:EC:6B:13`\n\n| Platform | File | SHA-256 Checksum |\n| :--- | :--- | :--- |\n| **Updater** | `app-archive.json` | `493328d543aaf9642cdac749ea377300b7f35208eb65cbcd2cc91bc17606db6d` |\n| **Android** | `novyse-1.4.0-20261130.1-android-arm64-v8a.apk` | `2c6189a4ed9ac1ad3323557018ed4e2c31ad3ebe52d36b42552ea24be5901a6f` |\n| **Android** | `novyse-1.4.0-20261130.1-android-armeabi-v7a.apk` | `594ff93f9844001628baf24096e4c2d1e7bcf78678197df67cf322f4dd180186` |\n| **Android** | `novyse-1.4.0-20261130.1-android-universal.apk` | `e6099d9b80bb6350f959f5310999a421a81e0b1db8df953f93169d0615c43c1f` |\n| **Android** | `novyse-1.4.0-20261130.1-android-x86_64.apk` | `0a0ead45d2e5c1757cdda02f58bc7736d52c030b9120281416a5b257acc7ec0d` |\n| **Android** | `novyse-1.4.0-20261130.1-android.aab` | `90d404c75cd283a6180b4cf043e31e390beb161c94c35445cc14a3419345d2f5` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.AppImage` | `04cc664694862fe23e8737a0f405c6c68169eb4b691f183248a942b7f0520973` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.deb` | `1a7f9de0a1446e9184d178c8a5eb6f035f14995e2e37a08a08df15ab9d10ce27` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.flatpak` | `4070c39aac12a7c33782964bbf29c526c997ef3663252b2a0fd129d0d0ab3e15` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.rpm` | `988db984d38ac09361c26944fb5e2f77286ac567db8a2e85b2f0cf1ad2929aed` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.snap` | `f55526b0e9ae154e79cbf56e9fa8058c674bd17e27ed043ad5555781ebbc28bf` |\n| **Linux** | `novyse-1.4.0-20261130.1-linux.tar.gz` | `191264160e415fcd2e6188713a2c509b432ec9f71a03a40ffcfa1f762d2d300b` |\n| **macOS** | `novyse-1.4.0-20261130.1-macos.dmg` | `2dda51c4444dce0eb0d0e46ac27e952e6f7ef41e1422097110c36f9da9d3b662` |\n| **macOS** | `novyse-1.4.0-20261130.1-macos.zip` | `f20c51d06d7a3355698d0b631fcea68b52e5a3f5db87e1967cdc206c6bd35feb` |\n| **Web** | `novyse-1.4.0-20261130.1-web.zip` | `6779d8e3daa9803cffb13b82d96c7098257907d8a9cbd54f945a6c74dba3795c` |\n| **Windows** | `novyse-1.4.0-20261130.1-windows-portable.exe` | `cf06833377a8e3f744c54fbc9cedf2a004754a97c0b3ba9bea5ca1d7364d4732` |\n| **Windows** | `novyse-1.4.0-20261130.1-windows-setup.exe` | `bda30b090658abd7250f2e7c7b1f39ddc55571e04a1d1d0ae6c4dc648245b52e` |\n| **Windows** | `novyse-1.4.0-20261130.1-windows-setup.msi` | `e781176b9b72b9bae21e6fd092b9a0a19c20e8df72c68279905aa94dbf7b952a` |\n| **Linux** | `novyse-linux-1.4.0-20261130.1-release.json` | `ba7282ee2ce5afa99cd4558a8cff0d20e381eedcd13427ae38038b399f9e5cce` |\n| **Linux** | `novyse-linux-1.4.0-20261130.1.zip` | `09cba3a18b6d6f74f7601fd0c9db7f18a35ff524e5ed86a1621b96ee90460091` |\n| **macOS** | `novyse-macos-1.4.0-20261130.1-release.json` | `b7f524e9a1cd3edd457e5ae8fe0e0f3f89b8076fc0898e8adc882e44e831c740` |\n| **macOS** | `novyse-macos-1.4.0-20261130.1.zip` | `f20c51d06d7a3355698d0b631fcea68b52e5a3f5db87e1967cdc206c6bd35feb` |\n| **Android** | `novyse-release-cert.pem` | `8bdb8944e128bbe133dca7fae412bc7739d81776274c8134387fd8c39f92c52c` |\n| **Windows** | `novyse-windows-1.4.0-20261130.1-release.json` | `5eaaa7423cde8046ac0a1e1a4725c8c0b4aa767ebb22518702d1e3fd7398ef55` |\n| **Windows** | `novyse-windows-1.4.0-20261130.1.zip` | `218768f1bd9f46c1d6b4044199eb7651ede86ec5dcbb3f312e5d66898e0f1bab` |\n",
+    "published_at": "2026-11-30T19:29:10Z",
+    "created_at": "2026-11-30T19:00:49Z",
+    "draft": false,
+    "prerelease": false,
+    "target_commitish": "production",
+    "assets": [
+      {
+        "name": "app-archive.json",
+        "size": 1061,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/app-archive.json"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-android-arm64-v8a.apk",
+        "size": 72797518,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-android-arm64-v8a.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-android-armeabi-v7a.apk",
+        "size": 62425044,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-android-armeabi-v7a.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-android-universal.apk",
+        "size": 206133265,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-android-universal.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-android-x86_64.apk",
+        "size": 83070251,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-android-x86_64.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-android.aab",
+        "size": 149008808,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-android.aab"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.AppImage",
+        "size": 37106880,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.AppImage"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.deb",
+        "size": 29127374,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.deb"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.flatpak",
+        "size": 23983392,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.flatpak"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.rpm",
+        "size": 25380835,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.rpm"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.snap",
+        "size": 30822400,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.snap"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-linux.tar.gz",
+        "size": 36701643,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.tar.gz"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-macos.dmg",
+        "size": 82416378,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-macos.dmg"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-macos.zip",
+        "size": 72566392,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-macos.zip"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-web.zip",
+        "size": 20777703,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-web.zip"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-windows-portable.exe",
+        "size": 35004284,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-portable.exe"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-windows-setup.exe",
+        "size": 38567041,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-setup.exe"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.1-windows-setup.msi",
+        "size": 53575680,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-setup.msi"
+      },
+      {
+        "name": "novyse-linux-1.4.0-20261130.1-release.json",
+        "size": 771,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-linux-1.4.0-20261130.1-release.json"
+      },
+      {
+        "name": "novyse-linux-1.4.0-20261130.1.zip",
+        "size": 37284112,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-linux-1.4.0-20261130.1.zip"
+      },
+      {
+        "name": "novyse-macos-1.4.0-20261130.1-release.json",
+        "size": 771,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-macos-1.4.0-20261130.1-release.json"
+      },
+      {
+        "name": "novyse-macos-1.4.0-20261130.1.zip",
+        "size": 72566392,
+        "download_count": 0,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-macos-1.4.0-20261130.1.zip"
+      },
+      {
+        "name": "novyse-release-cert.pem",
+        "size": 1291,
+        "download_count": 0,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-release-cert.pem"
+      },
+      {
+        "name": "novyse-windows-1.4.0-20261130.1-release.json",
+        "size": 775,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-windows-1.4.0-20261130.1-release.json"
+      },
+      {
+        "name": "novyse-windows-1.4.0-20261130.1.zip",
+        "size": 54674144,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-windows-1.4.0-20261130.1.zip"
+      }
+    ]
+  },
+  {
+    "tag_name": "v1.4.0-20261130.0",
+    "name": "Version 1.4.0-20261130.0",
+    "body": "# Novyse 1.4.0-20261130.0 - Profiles & Plugins\n\n## Features\n\n### Chat \n\n- **Message Deletion:** The chat list preview now updates when the last message is deleted, falling back to the previous message or clearing the preview. Deleting a message now asks for confirmation.\n- **Background Audio Playback:** Voice and audio messages keep playing when the app is in the background. They appear in the system media notification, on the lock screen, and respond to headset controls.\n- **Pinned Chats:** You can pin and unpin chats from the context menu or the selection bar. Pinned chats can be reordered by drag and drop.\n- **Chat Selection:** Chats in the chat list can be selected with a long press, or you can use a specific action on right click.\n\n### Comms \n\n- **Live Device Switching:** The app detects OS-level device changes and re-applies saved audio input and output routes without leaving and rejoining the room.\n- **Screen Share Cursor:** The screen share selector has a new toggle to show or hide the cursor. The gaming preset hides it by default.\n- **Screen Share Simulcast:** Custom screen share mode has a new opt-in simulcast option.\n- **Hide Screen Share Video:** You can locally hide a screen share video. The tile stays visible with a \"video off\" placeholder and an action to turn it back on.\n- **Activity Store:** The voice room bottom bar has a new activity store entry, and activity tiles have close controls.\n- **Activity Sounds:** Starting and stopping an activity now plays a sound.\n- **Activity Tiles:** Activities are shown as tiles in the voice room grid, using the same frame, radius, and grid as participant tiles.\n\n### Plugin \n\n- **Activity Plugin System:** Sandboxed web plugins can run as activities in voice rooms. Activities follow the room channel, and survive closing the call page. The new plugins module replaces the removed watch-together module.\n- **Plugin Store:** A searchable store lists plugins with banner, author, and capabilities. A detail sheet shows version, size, locales, minimum app version, channels, embedded sites, and the README.\n- **Plugin File Management:** Plugins can upload, confirm, download, and remove temporary files of up to 50 MiB through a prepare/confirm flow with S3 direct upload.\n- **Native Media Player:** Plugins that provide a direct media or stream URL are rendered by a native player surface.\n- **Plugin-Drawn Controls:** Plugins draw their own close, pin, fullscreen, and menu buttons through the new `ui.pin`, `ui.unpin`, and `ui.menu` APIs.\n- **Sandbox Security:** The plugin sandbox is served from a loopback origin and validates every frame against the origins declared by the plugin.\n- **Per-Platform Plugin Cache:** Plugin builds are cached, verified, and promoted per platform. The manifest is read at the tag of the build, so permissions cannot drift from the bundle.\n\n### Settings \n\n- **Profile Editing:** You can change your profile picture (with cropping), name, surname, and biography. The settings screen has a new row type to support this.\n- **Profile Customization:** You can add a profile banner and card images, choose color gradients, and set a birthday.\n- **App Icon Selection:** You can choose between three app icon variants (white, dark, sakura). This is available on Android, iOS, macOS, Windows, and Linux, and the web favicon follows your selection.\n\n### UI/UX \n\n- **Picker Components:** Added a datetime picker and a color picker component.\n\n### Authentication \n\n- **Legal Acceptance:** Onboarding now requires explicit acceptance of the legal documents.\n\n### Notification \n\n- **Web Notifications:** Added web notification platform detection.\n\n### Desktop \n\n- **Linux App Icon:** Linux now loads a custom application icon from Flutter assets.\n\n### Miscellaneous \n\n- **Legal Documents:** Added the privacy policy and terms of service. They are bundled as local assets for offline access and loaded from the auth API at runtime.\n\n## Bug Fixes\n\n### Chat \n\n- **Existing Chats:** Search now reopens an existing chat instead of showing the join modal.\n- **Message Actions:** Dialogs triggered from the message action menu now stay mounted after the menu route is closed.\n- **Top Bar:** Fixed the oversized top bar border radius that made the initial messages unviewable.\n- **Composer:** The emoji button stays at the bottom of a growing composer.\n- **Mention Bar:** Fixed the mention bar UI.\n- **Reply Colors:** Fixed colors in reply messages.\n- **Voice Messages:** Fixed the play button in vocal messages.\n\n### Comms \n\n- **Screen Share:** Fixed screen share not working, and switched the video codec to H.264.\n- **Screen Share Sound:** The screen share sound no longer plays for pre-existing publications.\n- **Share Tiles:** Only unmuted screen shares with a track are shown as tiles. The screen source thumbnail width is now bounded.\n- **Stale Pin/Fullscreen:** Fixed a pin or fullscreen state staying on a tile that no longer exists, which left the grid empty.\n- **Participant Volumes:** Saved per-user volumes are now reapplied when rejoining a room.\n- **Local User Tiles:** Local user tiles are now included in remote room views.\n- **Volume Row:** Aligned the volume row with the context menu items.\n- **Sub Header:** The name is now visible in the comms sub header, and the icon was changed.\n\n### Plugin \n\n- **Sandbox Reloading:** Fixed tiles flashing black because a painted sandbox was reloaded repeatedly. It now reloads only when the document never arrived.\n- **Tile State:** A remounted sandbox now shows the correct pin and fullscreen state.\n- **Disposal Errors:** Fixed an error when the provider was disposed while the activity channel was still reading the connection.\n\n### Notification \n\n- **Web Push:** Push notifications are disabled on the web platform, and permission errors are handled gracefully.\n- **Comms Dismiss:** Fixed an error on teardown and on unsupported platforms.\n\n### UI/UX \n\n- **User Card:** Fixed vocal chat gradient colors not using the cropped image as reference, and changed the green speaking effect.\n- **Android Gestures:** Fixed predictive back gestures on Android.\n- **Turnstile:** Turnstile initialization is deferred until after layout, fixing a challenge that rendered in an error state on Android.\n- **Account Deletion Text:** The text now states what account deletion actually removes.\n\n### Desktop \n\n- **Windows Tray:** The Windows tray icon now works as intended.\n- **Windows Resizing:** Fixed resizing lag on Windows.\n- **Linux Wayland:** Switched to an in-house fork for Wayland compatibility.\n\n### Distribution \n\n- **App Links:** The Android App Links file now ships with the web build and uses the release signing certificate.\n\n## Improvements\n\n### Chat \n\n- **Mobile Panel:** The emoji, sticker, and GIF panel now transitions in step with the keyboard animation.\n- **Attach Menu:** Reworked the media and message attach types. The menu now has an adaptive layout and improved segmented switch.\n\n### Database \n\n- **Chat List Performance:** The chat list is hydrated before the network round-trip and read with batched queries. Last-message lookups are indexed and chat sort keys are precomputed.\n\n### UI/UX \n\n- **Theme Radii:** Introduced a shared set of corner radii used by buttons, cards, sheets, dialogs, and context menus. The same values are sent to plugins.\n- **Image Decoding:** Avatars and message images are decoded at display size.\n- **Comms Volume Slider:** Changed the comms volume slider.\n- **Gradient Overlay:** You can now click through the progressive gradient overlay.\n- **Activity Tile:** The activity tile is a 16:9 surface again and uses the full grid width.\n- **Material UI:** Migrated from `material` to `material_ui`.\n\n### API \n\n- **Realtime:** Replaced the socket.io client with Centrifuge for realtime services.\n- **Activity Errors:** Starting an activity now surfaces the server status as a typed API error.\n\n### Distribution \n\n- **Web Build:** The web build now uses WASM, in both production and dev.\n- **Play Store:** Production releases are published to the Play Store production track. Release signing is enforced for Android builds.\n- **Desktop Updater:** Generates a portable helper policy for Linux and Windows.\n- **Linux Packaging:** Updated Flatpak (including the prebuilt LiveKit FFI library) and Snap builds.\n- **Build-Time Icons:** Launcher icons are generated at build time on all platforms instead of being committed.\n\n### Desktop \n\n- **Android Build Tooling:** Bumped AGP to 9.3.2 and updated Gradle and plugin versions.\n\n### Miscellaneous \n\n- **Storage:** The storage directory resolution is memoized.\n- **Dependencies:** Upgraded dependencies and updated to Flutter 3.50.1.\n- **Code Quality:** Sorted directives across the codebase and excluded generated localizations from the analyzer.\n\n## Known Issues\n\n---\n\n### Integrity Checksums\n\nBelow are the SHA-256 checksums to verify the authenticity and integrity of each file.\nFor detailed verification guides and platform instructions, see [BUILD.md](https://github.com/Novyse/novyse/blob/production/BUILD.md#verifying-release-artifacts).\n\n> **Android Official Signing Certificate SHA-256:** `AE:CC:02:60:F1:E9:79:79:81:F5:68:55:A5:AE:B9:56:88:9F:77:66:8C:7B:E2:A2:28:1A:AE:E3:B1:EC:6B:13`\n\n| Platform | File | SHA-256 Checksum |\n| :--- | :--- | :--- |\n| **Updater** | `app-archive.json` | `3396a7b8e46f1eb0525142451649b3bbcb5f837439e694c1e62bb5e1a659e683` |\n| **Android** | `novyse-1.4.0-20261130.0-android-arm64-v8a.apk` | `26cc0ca0b8965de7d5896c117a3deeeb42140a7271f3968c1f2c33ddb602c62a` |\n| **Android** | `novyse-1.4.0-20261130.0-android-armeabi-v7a.apk` | `7f64936a00617f46ae105501f83fe2e794012ed5cfa2b5f7d91dfc2f706e87dc` |\n| **Android** | `novyse-1.4.0-20261130.0-android-universal.apk` | `982131497f970f026b26482fab5d0030d90b2153fc29c387ce3986aaa7558f73` |\n| **Android** | `novyse-1.4.0-20261130.0-android-x86_64.apk` | `7192f32b48f4eff50c057e1871f7734fea88a82f8c2a546095451186ba7c901c` |\n| **Android** | `novyse-1.4.0-20261130.0-android.aab` | `333699de2f824e81ef586b7b3abb2028266649d9b6544a98c1b1783e72a432f4` |\n| **Linux** | `novyse-1.4.0-20261130.0-linux.AppImage` | `585e897e6a78f158a89797039fef743765c8f0332e0edd8996c0a5923dd4d5b8` |\n| **Linux** | `novyse-1.4.0-20261130.0-linux.deb` | `ea25101aba0c260ea075f66c71824e1bd7b003e6732cb88ddc872f153b16cd79` |\n| **Linux** | `novyse-1.4.0-20261130.0-linux.flatpak` | `3e41c575efb79663b3a55a8b0da222b87eed4e384e342d4b5e8437bef1d19833` |\n| **Linux** | `novyse-1.4.0-20261130.0-linux.rpm` | `21e9538148caa6222d6107e56998651625d31b92681ca28752d36d82882426cc` |\n| **Linux** | `novyse-1.4.0-20261130.0-linux.tar.gz` | `4b9274827b61662a6e14e3b195149b7e5499b563c888b21e00e187fecd932b1e` |\n| **macOS** | `novyse-1.4.0-20261130.0-macos.dmg` | `ce23404867cb34b8da8c7a4bad4879db6d754814c4661c2349962af6d9c2c676` |\n| **macOS** | `novyse-1.4.0-20261130.0-macos.zip` | `908e4421a38764067532cba8e308d964ed81b559a5626f90258f12ceae98f2da` |\n| **Web** | `novyse-1.4.0-20261130.0-web.zip` | `a37babec5041febae3d2e42326644aa4738683839b5a5502affabfe31c91c5a0` |\n| **Windows** | `novyse-1.4.0-20261130.0-windows-portable.exe` | `7c2a51ca7644382463943b3f928bc2dde23287e6cbd4c31e7d081733ef8b75a5` |\n| **Windows** | `novyse-1.4.0-20261130.0-windows-setup.exe` | `8d40ffe965b577da555954bbe7125975ad1cfdfc113f369828c37fb40510c1d5` |\n| **Windows** | `novyse-1.4.0-20261130.0-windows-setup.msi` | `b17724bda2039d19a14546dec787fc6ce1a13bf01ffcb0f42b1d5d144c7f16d1` |\n| **Linux** | `novyse-linux-1.4.0-20261130.0-release.json` | `a5a664a28f7ce4c4afc43b996b7ed85e9ba2492c6b7064ca5ec13354f2b6f42a` |\n| **Linux** | `novyse-linux-1.4.0-20261130.0.zip` | `715ebb1248b1c1f0b56201a17cdb0442357be216b402955bc4b65ded3b1ca5e2` |\n| **macOS** | `novyse-macos-1.4.0-20261130.0-release.json` | `1a0bc96718df8960b2170b0f6765adb02692bba89032d0d42611e5c727c1272e` |\n| **macOS** | `novyse-macos-1.4.0-20261130.0.zip` | `908e4421a38764067532cba8e308d964ed81b559a5626f90258f12ceae98f2da` |\n| **Android** | `novyse-release-cert.pem` | `8bdb8944e128bbe133dca7fae412bc7739d81776274c8134387fd8c39f92c52c` |\n| **Windows** | `novyse-windows-1.4.0-20261130.0-release.json` | `45baa084e2b2149399d63f6c1753b6f539de17c88527257a4b845652254de100` |\n| **Windows** | `novyse-windows-1.4.0-20261130.0.zip` | `4377dc9d1de3154058809d1ed44a0c6c7fa22110f96e16769a86e1da4224d5d5` |\n",
+    "published_at": "2026-11-30T14:38:40Z",
+    "created_at": "2026-11-30T14:13:13Z",
+    "draft": false,
+    "prerelease": false,
+    "target_commitish": "production",
+    "assets": [
+      {
+        "name": "app-archive.json",
+        "size": 1061,
+        "download_count": 5,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/app-archive.json"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-android-arm64-v8a.apk",
+        "size": 72666446,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-android-arm64-v8a.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-android-armeabi-v7a.apk",
+        "size": 62375892,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-android-armeabi-v7a.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-android-universal.apk",
+        "size": 205887505,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-android-universal.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-android-x86_64.apk",
+        "size": 83004715,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-android-x86_64.apk"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-android.aab",
+        "size": 148894632,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-android.aab"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-linux.AppImage",
+        "size": 37098688,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.AppImage"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-linux.deb",
+        "size": 29115002,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.deb"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-linux.flatpak",
+        "size": 23894528,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.flatpak"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-linux.rpm",
+        "size": 25371802,
+        "download_count": 3,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.rpm"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-linux.tar.gz",
+        "size": 36701275,
+        "download_count": 3,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.tar.gz"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-macos.dmg",
+        "size": 82457863,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-macos.dmg"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-macos.zip",
+        "size": 72529358,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-macos.zip"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-web.zip",
+        "size": 20776797,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-web.zip"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-windows-portable.exe",
+        "size": 34994852,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-windows-portable.exe"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-windows-setup.exe",
+        "size": 38547410,
+        "download_count": 4,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-windows-setup.exe"
+      },
+      {
+        "name": "novyse-1.4.0-20261130.0-windows-setup.msi",
+        "size": 53555200,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-windows-setup.msi"
+      },
+      {
+        "name": "novyse-linux-1.4.0-20261130.0-release.json",
+        "size": 771,
+        "download_count": 3,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-linux-1.4.0-20261130.0-release.json"
+      },
+      {
+        "name": "novyse-linux-1.4.0-20261130.0.zip",
+        "size": 37268810,
+        "download_count": 4,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-linux-1.4.0-20261130.0.zip"
+      },
+      {
+        "name": "novyse-macos-1.4.0-20261130.0-release.json",
+        "size": 771,
+        "download_count": 2,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-macos-1.4.0-20261130.0-release.json"
+      },
+      {
+        "name": "novyse-macos-1.4.0-20261130.0.zip",
+        "size": 72529358,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-macos-1.4.0-20261130.0.zip"
+      },
+      {
+        "name": "novyse-release-cert.pem",
+        "size": 1291,
+        "download_count": 1,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-release-cert.pem"
+      },
+      {
+        "name": "novyse-windows-1.4.0-20261130.0-release.json",
+        "size": 775,
+        "download_count": 4,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-windows-1.4.0-20261130.0-release.json"
+      },
+      {
+        "name": "novyse-windows-1.4.0-20261130.0.zip",
+        "size": 54655991,
+        "download_count": 4,
+        "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-windows-1.4.0-20261130.0.zip"
+      }
+    ]
+  },
+  {
     "tag_name": "v1.3.2-20261030.1",
     "name": "Version 1.3.2-20261030.1",
     "body": "# Novyse 1.3.2-20261030.1 - Flutter Migration\n\n## Features\n\n## Bug Fixes\n\n### Comms  \n\n- **Audio Capture:** Automatic gain control now stays enabled during audio capture, keeping input levels consistent.\n\n## Improvements\n\n### Distribution  \n\n- **Snap Package:** The Snap package now ships on the stable channel.\n\n## Known Issues\n\n---\n\n### Integrity Checksums\n\nBelow are the SHA-256 checksums to verify the authenticity and integrity of each file.\nFor detailed verification guides and platform instructions, see [BUILD.md](https://github.com/Novyse/novyse/blob/production/BUILD.md#verifying-release-artifacts).\n\n> **Android Official Signing Certificate SHA-256:** `AE:CC:02:60:F1:E9:79:79:81:F5:68:55:A5:AE:B9:56:88:9F:77:66:8C:7B:E2:A2:28:1A:AE:E3:B1:EC:6B:13`\n\n| Platform | File | SHA-256 Checksum |\n| :--- | :--- | :--- |\n| **Updater** | `app-archive.json` | `8e17283466896f123f7a0e5208244c9072695c5530a84fd915219c62e490bce2` |\n| **Android** | `novyse-1.3.2-20261030.1-android-arm64-v8a.apk` | `6ec39ef9cef69763ae524bc671c6ffb30dbca4ff742112650d1b1e4fb8c3e846` |\n| **Android** | `novyse-1.3.2-20261030.1-android-armeabi-v7a.apk` | `a334b020675a26e356f2059716830d37f635142db80d6d086053ee4b0b11e68e` |\n| **Android** | `novyse-1.3.2-20261030.1-android-universal.apk` | `a81057883a87e348edcbcc82fedb273b2aeac22677e9b67b606831dd21cdd427` |\n| **Android** | `novyse-1.3.2-20261030.1-android-x86_64.apk` | `a061742b2d71403605ffcac5d1d132ffb887bf34b18512216a96c791ea873382` |\n| **Android** | `novyse-1.3.2-20261030.1-android.aab` | `e0d3926f3421701bead1d9d3aa30dc5558d07a63895bb120572baea5b7b07b63` |\n| **Linux** | `novyse-1.3.2-20261030.1-linux.AppImage` | `348e1050518711256c1789b39e8e9bbb15e1a6f0662a82a689b4a219a9fba91e` |\n| **Linux** | `novyse-1.3.2-20261030.1-linux.deb` | `0eecf23f7f0946dce4ea3b351e5bb140110bab2cf7132b2e63ee153f15bf2e46` |\n| **Linux** | `novyse-1.3.2-20261030.1-linux.flatpak` | `20f481e5449d15e670d24ca752a9c1384bb0db384a12f0b1f3e07d82f2fe11f4` |\n| **Linux** | `novyse-1.3.2-20261030.1-linux.rpm` | `90ac96531bb78eabd1bf4271c1ae3d9da542a24903b1b3f914f92eede25e86da` |\n| **Linux** | `novyse-1.3.2-20261030.1-linux.tar.gz` | `b2f46b9f5f253d2b926a7f3e56966163fc7de70db3048eae660f94283c334aba` |\n| **macOS** | `novyse-1.3.2-20261030.1-macos.dmg` | `202a87645c35ec4f81a0ce9ef97ea1a736a11bcb6f54e315edfba8d8a8a2ce0d` |\n| **macOS** | `novyse-1.3.2-20261030.1-macos.zip` | `603c356e01fd0ae88304cacab73cf156128054c1a3429c5fffc8b86c12511f5e` |\n| **Web** | `novyse-1.3.2-20261030.1-web.zip` | `c07d7660a9a1ba81c77a38c04d5b6b412038ee9e30ce12b808de4191d6223e31` |\n| **Windows** | `novyse-1.3.2-20261030.1-windows-portable.exe` | `fa3c07e3c32233bdd00b0ce6db66c4ca5ca3d291fc76afe7c41cd81b8235c713` |\n| **Windows** | `novyse-1.3.2-20261030.1-windows-setup.exe` | `424ab6cf416f6876ffb3a969398df0408179886f14c147e5214a8f8826527697` |\n| **Windows** | `novyse-1.3.2-20261030.1-windows-setup.msi` | `41555f181ceba3b8b5ce6a8b60604d0648f7d707bc3812e9f3ea8815ec7055a3` |\n| **Linux** | `novyse-linux-1.3.2-20261030.1-release.json` | `12892e312ac533a3e0721e670d21a97de4caa068ac91e4a978c9c80a87edee9b` |\n| **Linux** | `novyse-linux-1.3.2-20261030.1.zip` | `d9ea2e3785fdd528dc4d9c18a7b0e940bb9c2fbe52ecd23443090f68c7c08adb` |\n| **macOS** | `novyse-macos-1.3.2-20261030.1-release.json` | `c7c2dde9245188854ef921409de7197d5a68b700a92c2e83e2af0e35113eeea4` |\n| **macOS** | `novyse-macos-1.3.2-20261030.1.zip` | `603c356e01fd0ae88304cacab73cf156128054c1a3429c5fffc8b86c12511f5e` |\n| **Android** | `novyse-release-cert.pem` | `8bdb8944e128bbe133dca7fae412bc7739d81776274c8134387fd8c39f92c52c` |\n| **Windows** | `novyse-windows-1.3.2-20261030.1-release.json` | `ace6a705c4e589309255ee6bbe2ff026c04a277c492a00688f003d574332db3d` |\n| **Windows** | `novyse-windows-1.3.2-20261030.1.zip` | `8d68e3b5f7dce3867f6af369a4c4ecdb3119f6285447cad63834e3ec3c7c7c00` |\n",
@@ -18,7 +336,7 @@
       {
         "name": "novyse-1.3.2-20261030.1-android-arm64-v8a.apk",
         "size": 68791020,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.1/novyse-1.3.2-20261030.1-android-arm64-v8a.apk"
       },
       {
@@ -72,7 +390,7 @@
       {
         "name": "novyse-1.3.2-20261030.1-linux.tar.gz",
         "size": 35729432,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.1/novyse-1.3.2-20261030.1-linux.tar.gz"
       },
       {
@@ -96,13 +414,13 @@
       {
         "name": "novyse-1.3.2-20261030.1-windows-portable.exe",
         "size": 34828549,
-        "download_count": 1,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.1/novyse-1.3.2-20261030.1-windows-portable.exe"
       },
       {
         "name": "novyse-1.3.2-20261030.1-windows-setup.exe",
         "size": 38315703,
-        "download_count": 1,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.1/novyse-1.3.2-20261030.1-windows-setup.exe"
       },
       {
@@ -120,7 +438,7 @@
       {
         "name": "novyse-linux-1.3.2-20261030.1.zip",
         "size": 36185891,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.1/novyse-linux-1.3.2-20261030.1.zip"
       },
       {
@@ -204,7 +522,7 @@
       {
         "name": "novyse-1.3.2-20261030.0-linux.AppImage",
         "size": 36078784,
-        "download_count": 7,
+        "download_count": 8,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.0/novyse-1.3.2-20261030.0-linux.AppImage"
       },
       {
@@ -228,13 +546,13 @@
       {
         "name": "novyse-1.3.2-20261030.0-linux.tar.gz",
         "size": 35728561,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.0/novyse-1.3.2-20261030.0-linux.tar.gz"
       },
       {
         "name": "novyse-1.3.2-20261030.0-macos.dmg",
         "size": 78761946,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.3.2-20261030.0/novyse-1.3.2-20261030.0-macos.dmg"
       },
       {
