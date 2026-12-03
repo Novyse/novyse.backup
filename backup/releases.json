@@ -48,7 +48,7 @@
       {
         "name": "novyse-1.4.0-20261130.1-linux.AppImage",
         "size": 37106880,
-        "download_count": 1,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.AppImage"
       },
       {
@@ -210,7 +210,7 @@
       {
         "name": "novyse-1.4.0-20261130.0-linux.AppImage",
         "size": 37098688,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.AppImage"
       },
       {
@@ -240,7 +240,7 @@
       {
         "name": "novyse-1.4.0-20261130.0-macos.dmg",
         "size": 82457863,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-macos.dmg"
       },
       {
@@ -1236,19 +1236,19 @@
       {
         "name": "latest-linux.yml",
         "size": 644,
-        "download_count": 113,
+        "download_count": 114,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest-linux.yml"
       },
       {
         "name": "latest-mac.yml",
         "size": 477,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest-mac.yml"
       },
       {
         "name": "latest.yml",
         "size": 340,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest.yml"
       },
       {
@@ -1338,7 +1338,7 @@
       {
         "name": "Novyse.dmg",
         "size": 133557162,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/Novyse.dmg"
       },
       {
