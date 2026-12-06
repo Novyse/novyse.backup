@@ -210,7 +210,7 @@
       {
         "name": "novyse-1.4.0-20261130.0-linux.AppImage",
         "size": 37098688,
-        "download_count": 3,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.0/novyse-1.4.0-20261130.0-linux.AppImage"
       },
       {
@@ -1134,13 +1134,13 @@
       {
         "name": "Novyse-Portable.exe",
         "size": 116609257,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.2.0-20260831.0/Novyse-Portable.exe"
       },
       {
         "name": "Novyse-Setup.exe",
         "size": 116770774,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.2.0-20260831.0/Novyse-Setup.exe"
       },
       {
@@ -1236,19 +1236,19 @@
       {
         "name": "latest-linux.yml",
         "size": 644,
-        "download_count": 114,
+        "download_count": 115,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest-linux.yml"
       },
       {
         "name": "latest-mac.yml",
         "size": 477,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest-mac.yml"
       },
       {
         "name": "latest.yml",
         "size": 340,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/latest.yml"
       },
       {
@@ -1278,13 +1278,13 @@
       {
         "name": "Novyse-Portable.exe",
         "size": 115324195,
-        "download_count": 6,
+        "download_count": 7,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/Novyse-Portable.exe"
       },
       {
         "name": "Novyse-Setup.exe",
         "size": 115485699,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/Novyse-Setup.exe"
       },
       {
@@ -1326,7 +1326,7 @@
       {
         "name": "Novyse.AppImage",
         "size": 147072138,
-        "download_count": 2,
+        "download_count": 6,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.1.0-20260614.0/Novyse.AppImage"
       },
       {
