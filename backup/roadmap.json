@@ -7,7 +7,7 @@
     "closed": false,
     "closedAt": null,
     "createdAt": "2026-06-07T13:45:39Z",
-    "updatedAt": "2026-12-04T15:28:29Z"
+    "updatedAt": "2026-12-06T21:49:51Z"
   },
   "org": "Novyse",
   "fields": [
@@ -198,20 +198,16 @@
           "name": "v1.4 - Profiles & Plugins"
         },
         {
-          "id": "6e047262",
-          "name": "v1.5 - Voice Evolution"
-        },
-        {
           "id": "50b46d3c",
-          "name": "v1.6 - Beyond Text"
+          "name": "v1.5 - Beyond Text"
         },
         {
           "id": "92770627",
-          "name": "v1.7 - AI and Bot Integration"
+          "name": "v1.6 - AI and Bot Integration"
         },
         {
           "id": "8249d263",
-          "name": "v1.8 - Self-hosting"
+          "name": "v1.7 - Self-hosting"
         }
       ]
     },
@@ -344,7 +340,7 @@
         "__typename": "Issue",
         "number": 331,
         "title": "Noise removal",
-        "state": "OPEN",
+        "state": "CLOSED",
         "url": "https://github.com/Novyse/novyse/issues/331",
         "repository": {
           "nameWithOwner": "Novyse/novyse"
@@ -369,7 +365,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }
@@ -383,7 +379,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "In Progress",
+            "name": "Completed",
             "field": {
               "name": "Status"
             }
@@ -419,7 +415,7 @@
         "__typename": "Issue",
         "number": 373,
         "title": "[Windows] Poor outbound microphone audio quality",
-        "state": "OPEN",
+        "state": "CLOSED",
         "url": "https://github.com/Novyse/novyse/issues/373",
         "repository": {
           "nameWithOwner": "Novyse/novyse"
@@ -438,7 +434,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }
@@ -452,7 +448,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "In Progress",
+            "name": "Completed",
             "field": {
               "name": "Status"
             }
@@ -488,7 +484,7 @@
         "__typename": "Issue",
         "number": 371,
         "title": "Screen Share audio",
-        "state": "OPEN",
+        "state": "CLOSED",
         "url": "https://github.com/Novyse/novyse/issues/371",
         "repository": {
           "nameWithOwner": "Novyse/novyse"
@@ -513,7 +509,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }
@@ -527,7 +523,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "In Progress",
+            "name": "Completed",
             "field": {
               "name": "Status"
             }
@@ -588,7 +584,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -2178,7 +2174,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }
@@ -13311,7 +13307,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -13386,7 +13382,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -13530,7 +13526,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.7 - AI and Bot Integration",
+            "name": "v1.6 - AI and Bot Integration",
             "field": {
               "name": "Version"
             }
@@ -13605,7 +13601,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.7 - AI and Bot Integration",
+            "name": "v1.6 - AI and Bot Integration",
             "field": {
               "name": "Version"
             }
@@ -13680,7 +13676,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.7 - AI and Bot Integration",
+            "name": "v1.6 - AI and Bot Integration",
             "field": {
               "name": "Version"
             }
@@ -13755,7 +13751,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.7 - AI and Bot Integration",
+            "name": "v1.6 - AI and Bot Integration",
             "field": {
               "name": "Version"
             }
@@ -13830,7 +13826,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.8 - Self-hosting",
+            "name": "v1.7 - Self-hosting",
             "field": {
               "name": "Version"
             }
@@ -13905,7 +13901,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.8 - Self-hosting",
+            "name": "v1.7 - Self-hosting",
             "field": {
               "name": "Version"
             }
@@ -13980,7 +13976,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.8 - Self-hosting",
+            "name": "v1.7 - Self-hosting",
             "field": {
               "name": "Version"
             }
@@ -14055,7 +14051,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.8 - Self-hosting",
+            "name": "v1.7 - Self-hosting",
             "field": {
               "name": "Version"
             }
@@ -14130,7 +14126,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.8 - Self-hosting",
+            "name": "v1.7 - Self-hosting",
             "field": {
               "name": "Version"
             }
@@ -14369,7 +14365,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -15262,7 +15258,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -16099,7 +16095,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -16287,7 +16283,7 @@
         "__typename": "Issue",
         "number": 322,
         "title": "[Linux] Wayland screen share",
-        "state": "OPEN",
+        "state": "CLOSED",
         "url": "https://github.com/Novyse/novyse/issues/322",
         "repository": {
           "nameWithOwner": "Novyse/novyse"
@@ -16306,7 +16302,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Voice Evolution",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }
@@ -16320,7 +16316,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "Blocked",
+            "name": "Completed",
             "field": {
               "name": "Status"
             }
@@ -17648,7 +17644,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.6 - Beyond Text",
+            "name": "v1.5 - Beyond Text",
             "field": {
               "name": "Version"
             }
@@ -17828,8 +17824,560 @@
           }
         ]
       }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO32N0",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 374,
+        "title": "Biometric authentication on app launch",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/374",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "Biometric authentication on app launch",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Authentication",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO32gE",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 375,
+        "title": "Biometric authentication for specific chats",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/375",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "Biometric authentication for specific chats",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Authentication",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO325M",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 376,
+        "title": "In-app voice message trimming and editing",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/376",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "In-app voice message trimming and editing",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Media",
+            "field": {
+              "name": "Category"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO33Po",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 377,
+        "title": "In-app Markdown file viewer",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/377",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "In-app Markdown file viewer",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Media",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO33V4",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 378,
+        "title": "In-app PDF viewer",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/378",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "In-app PDF viewer",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Chat",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO33-w",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 379,
+        "title": "In-app video message editing",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/379",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "In-app video message editing",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Media",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO34U4",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 380,
+        "title": "User blocking functionality",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/380",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "User blocking functionality",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client+Server",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Chat",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
+    },
+    {
+      "id": "PVTI_lADOCuSSY84BZ912zhO34ko",
+      "isArchived": false,
+      "content": {
+        "__typename": "Issue",
+        "number": 381,
+        "title": "Add Low Power mode",
+        "state": "OPEN",
+        "url": "https://github.com/Novyse/novyse/issues/381",
+        "repository": {
+          "nameWithOwner": "Novyse/novyse"
+        },
+        "labels": {
+          "nodes": []
+        },
+        "assignees": {
+          "nodes": []
+        }
+      },
+      "fieldValues": {
+        "nodes": [
+          {
+            "__typename": "ProjectV2ItemFieldRepositoryValue"
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Unassigned",
+            "field": {
+              "name": "Version"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldTextValue",
+            "text": "Add Low Power mode",
+            "field": {
+              "name": "Title"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Planned",
+            "field": {
+              "name": "Status"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Feature",
+            "field": {
+              "name": "Classification"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Client",
+            "field": {
+              "name": "Scope"
+            }
+          },
+          {
+            "__typename": "ProjectV2ItemFieldSingleSelectValue",
+            "name": "Miscellaneous",
+            "field": {
+              "name": "Category"
+            }
+          }
+        ]
+      }
     }
   ],
-  "fetched": 237,
-  "totalCount": 237
+  "fetched": 245,
+  "totalCount": 245
 }

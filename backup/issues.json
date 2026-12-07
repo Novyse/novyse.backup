@@ -1,18 +1,274 @@
 [
   {
-    "number": 373,
-    "title": "[Windows] Poor outbound microphone audio quality",
+    "number": 381,
+    "title": "Add Low Power mode",
     "state": "open",
     "state_reason": null,
     "is_pull_request": false,
     "labels": [],
     "assignees": [],
     "milestone": null,
-    "created_at": "2026-12-02T13:16:34Z",
-    "updated_at": "2026-12-02T13:16:34Z",
+    "created_at": "2026-12-06T11:12:48Z",
+    "updated_at": "2026-12-06T11:12:48Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 0,
+    "body": "Introduce a power-saving mode in settings to reduce battery and background resource consumption. When enabled, the app should disable automatic media downloads, throttle non-essential WebSocket events (such as typing indicators and live presence updates), and reduce UI animations.",
+    "url": "https://github.com/Novyse/novyse/issues/381",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 380,
+    "title": "User blocking functionality",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:12:19Z",
+    "updated_at": "2026-12-06T11:12:19Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Allow users to block other contacts directly from their profile or chat settings. Once blocked, the user should no longer be able to send messages, initiate calls, or view online status/profile updates, and a clear option to unblock them should be available in the privacy settings.",
+    "url": "https://github.com/Novyse/novyse/issues/380",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 379,
+    "title": "In-app video message editing",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:11:42Z",
+    "updated_at": "2026-12-06T11:11:42Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Introduce lightweight video editing tools before sending recorded or selected video messages. Users should be able to trim the video duration, crop/adjust the aspect ratio, and optionally mute the audio track directly within the media preview screen before sending.",
+    "url": "https://github.com/Novyse/novyse/issues/379",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 378,
+    "title": "In-app PDF viewer",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:11:07Z",
+    "updated_at": "2026-12-06T11:11:07Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Integrate a native in-app PDF viewer so users can read shared PDF documents without leaving the application. Tapping on a PDF attachment should open a dedicated viewer screen supporting smooth scrolling, pinch-to-zoom, and page navigation indicators.",
+    "url": "https://github.com/Novyse/novyse/issues/378",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 377,
+    "title": "In-app Markdown file viewer",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:10:17Z",
+    "updated_at": "2026-12-06T11:10:17Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Add a dedicated in-app UI component to render and view Markdown (.md) files directly within the chat interface. When a user taps on a shared Markdown attachment, it should open a clean, properly formatted reader view (supporting headers, code blocks, lists, and links) instead of prompting to open an external app.",
+    "url": "https://github.com/Novyse/novyse/issues/377",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 376,
+    "title": "In-app voice message trimming and editing",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:09:41Z",
+    "updated_at": "2026-12-06T11:09:41Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Provide basic audio editing capabilities for voice messages before sending them. Once a recording is paused, users should be able to preview the audio waveform and trim the start or end of the clip to remove unwanted silence or mistakes before dispatching the message.",
+    "url": "https://github.com/Novyse/novyse/issues/376",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 375,
+    "title": "Biometric authentication for specific chats",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:09:02Z",
+    "updated_at": "2026-12-06T11:09:57Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Allow users to lock individual conversations behind biometric authentication or the device PIN/passcode. Users should be able to mark specific chats as locked from the chat settings, requiring authentication every time they attempt to open that thread. Locked chats should also hide message previews in the main chat list and notifications.",
+    "url": "https://github.com/Novyse/novyse/issues/375",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 374,
+    "title": "Biometric authentication on app launch",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-06T11:08:31Z",
+    "updated_at": "2026-12-06T11:09:50Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Implement an app-level security lock that prompts the user for biometric authentication (fingerprint or Face ID) or device PIN/passcode upon opening the application. Access to the main interface and chat list should remain blocked until authentication succeeds. Include a toggle in the app settings to enable or disable this feature.",
+    "url": "https://github.com/Novyse/novyse/issues/374",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 373,
+    "title": "[Windows] Poor outbound microphone audio quality",
+    "state": "closed",
+    "state_reason": "completed",
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-02T13:16:34Z",
+    "updated_at": "2026-12-06T12:44:38Z",
+    "closed_at": "2026-12-06T12:44:38Z",
+    "author": "SamueleOrazioDurante",
+    "comments_count": 1,
     "body": "Outbound microphone audio on Windows desktop (flutter_webrtc 1.6.3) sounds muffled and heavily degraded compared to Flutter Web (Chrome) using the exact same app, physical microphone, and room. Inbound audio playback on Windows is clear, and Opus settings (48 kHz / 128 kbps), WebRTC audio filters (EC/NS/AGC), and Windows WASAPI format (48 kHz) have been ruled out, pointing to a native capture or sample-rate issue in the Windows ADM path.",
     "url": "https://github.com/Novyse/novyse/issues/373",
     "parent": null,
@@ -29,7 +285,16 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "comments": []
+    "comments": [
+      {
+        "id": 7457607080,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-06T12:44:38Z",
+        "updated_at": "2026-12-06T12:44:38Z",
+        "body": "Risolto con fork nativa di webrtc\n[SamueleOrazioDurante/flutter-webrt/d5d954002ed44a7981fc24384e8820d9bbdd2862](https://github.com/SamueleOrazioDurante/flutter-webrtc/commit/d5d954002ed44a7981fc24384e8820d9bbdd2862)",
+        "url": "https://github.com/Novyse/novyse/issues/373#issuecomment-7457607080"
+      }
+    ]
   },
   {
     "number": 372,
@@ -81,17 +346,17 @@
   {
     "number": 371,
     "title": "Screen Share audio",
-    "state": "open",
-    "state_reason": null,
+    "state": "closed",
+    "state_reason": "completed",
     "is_pull_request": false,
     "labels": [],
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-30T10:17:08Z",
-    "updated_at": "2026-12-04T17:54:07Z",
-    "closed_at": null,
+    "updated_at": "2026-12-06T12:46:49Z",
+    "closed_at": "2026-12-06T12:45:14Z",
     "author": "SamueleOrazioDurante",
-    "comments_count": 1,
+    "comments_count": 2,
     "body": "Adds the ability to capture and stream audio isolated to a single application window during screen sharing, rather than broadcasting full system audio. Fully supported cross-platform across Windows, macOS, and Linux.",
     "url": "https://github.com/Novyse/novyse/issues/371",
     "parent": null,
@@ -114,7 +379,7 @@
         "node_id": "IFDV_kgDOAT_H6A",
         "data_type": "date",
         "issue_field_name": "Target date",
-        "value": "2026-12-31"
+        "value": "2026-12-06"
       }
     ],
     "issue_dependencies": {
@@ -131,6 +396,14 @@
         "updated_at": "2026-12-04T17:54:07Z",
         "body": "Tested on linux only with wayland, should work well everywhere",
         "url": "https://github.com/Novyse/novyse/issues/371#issuecomment-7419622457"
+      },
+      {
+        "id": 7457610917,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-06T12:44:56Z",
+        "updated_at": "2026-12-06T12:44:56Z",
+        "body": "Testato anche su windows e funziona perfettamente",
+        "url": "https://github.com/Novyse/novyse/issues/371#issuecomment-7457610917"
       }
     ]
   },
@@ -1578,17 +1851,17 @@
   {
     "number": 331,
     "title": "Noise removal",
-    "state": "open",
-    "state_reason": null,
+    "state": "closed",
+    "state_reason": "completed",
     "is_pull_request": false,
     "labels": [],
     "assignees": [],
     "milestone": null,
     "created_at": "2026-10-13T12:22:14Z",
-    "updated_at": "2026-12-04T15:53:58Z",
-    "closed_at": null,
+    "updated_at": "2026-12-06T21:49:49Z",
+    "closed_at": "2026-12-06T21:49:49Z",
     "author": "SamueleOrazioDurante",
-    "comments_count": 2,
+    "comments_count": 3,
     "body": "Integrate an advanced audio processing pipeline for WebRTC voice calls across all supported platforms (Web, Desktop, and Mobile). We plan to implement ML-based noise suppression using both RNNoise (for lightweight, low-latency environments) and DeepFilterNet (for high-fidelity speech enhancement), alongside robust acoustic echo cancellation (AEC). Additionally, this introduces user-facing audio preferences, allowing members to toggle noise removal on/off, choose between processing models, and manage input gain and gating for a clearer voice chat experience.",
     "url": "https://github.com/Novyse/novyse/issues/331",
     "parent": null,
@@ -1611,7 +1884,7 @@
         "node_id": "IFDV_kgDOANMJlA",
         "data_type": "date",
         "issue_field_name": "Target date",
-        "value": "2026-12-31"
+        "value": "2026-12-07"
       }
     ],
     "issue_dependencies": {
@@ -1636,6 +1909,14 @@
         "updated_at": "2026-12-04T15:53:58Z",
         "body": "Per quanto riguarda DeepFilterNet è già stato testato ed è funzionante ma aumenta di troppo il peso dell'eseguibile, dovrà quindi essere implementato un meccanisco per scaricarlo compilato da qualche fonte, o compilarlo direttamente da fonte quando necessario, da capire",
         "url": "https://github.com/Novyse/novyse/issues/331#issuecomment-7416577526"
+      },
+      {
+        "id": 7465594011,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-06T21:49:49Z",
+        "updated_at": "2026-12-06T21:49:49Z",
+        "body": "Aggiunto supporto a deepfilternet https://github.com/Novyse/packages/commit/53be83714e0fece0e61d10972b292e87c918d0cf",
+        "url": "https://github.com/Novyse/novyse/issues/331#issuecomment-7465594011"
       }
     ]
   },
@@ -1923,18 +2204,18 @@
   {
     "number": 322,
     "title": "[Linux] Wayland screen share",
-    "state": "open",
-    "state_reason": null,
+    "state": "closed",
+    "state_reason": "completed",
     "is_pull_request": false,
     "labels": [],
     "assignees": [],
     "milestone": null,
     "created_at": "2026-10-07T20:22:41Z",
-    "updated_at": "2026-10-08T08:33:45Z",
-    "closed_at": null,
+    "updated_at": "2026-12-06T13:23:57Z",
+    "closed_at": "2026-12-06T13:23:57Z",
     "author": "SamueleOrazioDurante",
-    "comments_count": 1,
-    "body": "When initiating a screen share via `navigator.mediaDevices.getDisplayMedia()` without passing an explicit `deviceId` on Linux Wayland:\n\n1. [ ] **Double portal prompt on initial call:** The OS permissions/source picker dialog (`xdg-desktop-portal`) appears **twice** in a row before capturing begins. On subsequent screen-share sessions in the same app lifecycle, it only prompts once.\n2. [x] **Cannot share individual windows:** The portal dialog only shows physical monitors/displays; the \"Window\" tab/option is completely absent.\n\n---\n\n### Root Cause Analysis (`common/cpp/src/flutter_screen_capture.cc`)\n\n#### 1. Double prompt on initial call:\nIn `FlutterScreenCapture::GetDisplayMedia`:\n```cpp\n#ifdef __linux__\n  if (!source.get() && !sources_.empty() && source_id == \"0\") {\n    source = sources_.front();\n  }\n  if (!source.get()) {\n    EncodableList types;\n    types.push_back(EncodableValue(std::string(\"screen\")));\n    BuildDesktopSourcesList(types, true); // <--- Triggers Portal Prompt #1\n    for (auto src : sources_) {\n      if (src->id().std_string() == source_id) {\n        source = src;\n      }\n    }\n    if (!source.get() && !sources_.empty() && source_id == \"0\") {\n      source = sources_.front();\n    }\n  }\n#endif\n```\n- **First call:** `sources_` is empty in memory, so `if (!source.get())` evaluates to `true` and triggers `BuildDesktopSourcesList`. On Wayland, this interacts with `xdg-desktop-portal` (`SelectSources`), prompting the user (**Prompt 1**).\n- Immediately afterward, `base_->desktop_device_->CreateDesktopCapturer(source, show_cursor)` is called to create the actual PipeWire capturer instance. When started, `BaseCapturerPipeWire` initiates its own portal session, causing the portal dialog to appear again (**Prompt 2**).\n- **Subsequent calls:** `sources_` already retains the cached entry in memory (`!sources_.empty()`), so `source = sources_.front()` succeeds and `BuildDesktopSourcesList` is skipped, leaving only Prompt 2.\n\n#### 2. Display-only restriction (no window sharing):\n- `GetDisplayMedia` hardcodes `types.push_back(EncodableValue(std::string(\"screen\")))`. It never requests `\"window\"`.\n- In `libwebrtc`, `DesktopType::kScreen` translates to the portal `ScreenCast` option `types = 1` (`MONITOR`). Because the `WINDOW` flag (`2`) or combined flags (`1 | 2 = 3`) are not passed to `SelectSources`, `xdg-desktop-portal` restricts the system picker strictly to entire screens.\n",
+    "comments_count": 2,
+    "body": "When initiating a screen share via `navigator.mediaDevices.getDisplayMedia()` without passing an explicit `deviceId` on Linux Wayland:\n\n1. [x] **Double portal prompt on initial call:** The OS permissions/source picker dialog (`xdg-desktop-portal`) appears **twice** in a row before capturing begins. On subsequent screen-share sessions in the same app lifecycle, it only prompts once.\n2. [x] **Cannot share individual windows:** The portal dialog only shows physical monitors/displays; the \"Window\" tab/option is completely absent.\n\n---\n\n### Root Cause Analysis (`common/cpp/src/flutter_screen_capture.cc`)\n\n#### 1. Double prompt on initial call:\nIn `FlutterScreenCapture::GetDisplayMedia`:\n```cpp\n#ifdef __linux__\n  if (!source.get() && !sources_.empty() && source_id == \"0\") {\n    source = sources_.front();\n  }\n  if (!source.get()) {\n    EncodableList types;\n    types.push_back(EncodableValue(std::string(\"screen\")));\n    BuildDesktopSourcesList(types, true); // <--- Triggers Portal Prompt #1\n    for (auto src : sources_) {\n      if (src->id().std_string() == source_id) {\n        source = src;\n      }\n    }\n    if (!source.get() && !sources_.empty() && source_id == \"0\") {\n      source = sources_.front();\n    }\n  }\n#endif\n```\n- **First call:** `sources_` is empty in memory, so `if (!source.get())` evaluates to `true` and triggers `BuildDesktopSourcesList`. On Wayland, this interacts with `xdg-desktop-portal` (`SelectSources`), prompting the user (**Prompt 1**).\n- Immediately afterward, `base_->desktop_device_->CreateDesktopCapturer(source, show_cursor)` is called to create the actual PipeWire capturer instance. When started, `BaseCapturerPipeWire` initiates its own portal session, causing the portal dialog to appear again (**Prompt 2**).\n- **Subsequent calls:** `sources_` already retains the cached entry in memory (`!sources_.empty()`), so `source = sources_.front()` succeeds and `BuildDesktopSourcesList` is skipped, leaving only Prompt 2.\n\n#### 2. Display-only restriction (no window sharing):\n- `GetDisplayMedia` hardcodes `types.push_back(EncodableValue(std::string(\"screen\")))`. It never requests `\"window\"`.\n- In `libwebrtc`, `DesktopType::kScreen` translates to the portal `ScreenCast` option `types = 1` (`MONITOR`). Because the `WINDOW` flag (`2`) or combined flags (`1 | 2 = 3`) are not passed to `SelectSources`, `xdg-desktop-portal` restricts the system picker strictly to entire screens.\n",
     "url": "https://github.com/Novyse/novyse/issues/322",
     "parent": null,
     "sub_issues_summary": {
@@ -1958,6 +2239,14 @@
         "updated_at": "2026-10-08T08:33:45Z",
         "body": "When calling `getDisplayMedia()`, the `flutter_webrtc` plugin internally creates **two separate WebRTC capturer instances on parallel worker threads**:\n 1. A temporary one (`BuildDesktopSourcesList`) just to query available sources.\n 2. The actual streaming capturer (`CreateDesktopCapturer`) to acquire the video feed.\n\nBecause both instances originate from the precompiled `libwebrtc.so` and make identical, concurrent D-Bus calls, intercepting or cancelling one of them from outside the library triggers an unavoidable thread race condition that cancels the active stream and breaks PipeWire video capture. \n\nA clean fix would require modifying the `flutter_webrtc` plugin itself to bypass the dummy enumeration step on Wayland, we should consider opening an issue on the official flutter_webrtc library.",
         "url": "https://github.com/Novyse/novyse/issues/322#issuecomment-6055987593"
+      },
+      {
+        "id": 7458129131,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-06T13:23:57Z",
+        "updated_at": "2026-12-06T13:23:57Z",
+        "body": "Webrtc fork fix [SamueleOrazioDurante/flutter-webrtc/a631cc110afc7f936b6e87108638c073e9e5a859](https://github.com/SamueleOrazioDurante/flutter-webrtc/commit/a631cc110afc7f936b6e87108638c073e9e5a859)",
+        "url": "https://github.com/Novyse/novyse/issues/322#issuecomment-7458129131"
       }
     ]
   },
