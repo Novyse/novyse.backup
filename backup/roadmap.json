@@ -7,7 +7,7 @@
     "closed": false,
     "closedAt": null,
     "createdAt": "2026-06-07T13:45:39Z",
-    "updatedAt": "2026-12-06T21:49:51Z"
+    "updatedAt": "2026-12-07T14:27:31Z"
   },
   "org": "Novyse",
   "fields": [
@@ -584,7 +584,7 @@
           },
           {
             "__typename": "ProjectV2ItemFieldSingleSelectValue",
-            "name": "v1.5 - Beyond Text",
+            "name": "v1.4 - Profiles & Plugins",
             "field": {
               "name": "Version"
             }

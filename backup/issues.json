@@ -306,10 +306,10 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-30T10:17:54Z",
-    "updated_at": "2026-11-30T10:25:36Z",
+    "updated_at": "2026-12-07T14:27:53Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
-    "comments_count": 0,
+    "comments_count": 1,
     "body": "Introduces customizable keyboard shortcuts working both globally (system-wide, even when the app is in the background) and locally (in-app). Supports quick actions across both text chats and voice/comms channels for faster navigation and call control.",
     "url": "https://github.com/Novyse/novyse/issues/372",
     "parent": null,
@@ -341,7 +341,16 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "comments": []
+    "comments": [
+      {
+        "id": 7485134104,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-07T14:27:53Z",
+        "updated_at": "2026-12-07T14:27:53Z",
+        "body": "c6b82648bae5de6cc47a7338d49c3cf64e54601f",
+        "url": "https://github.com/Novyse/novyse/issues/372#issuecomment-7485134104"
+      }
+    ]
   },
   {
     "number": 371,
