@@ -12,7 +12,7 @@
       {
         "name": "app-archive.json",
         "size": 1061,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261207.0/app-archive.json"
       },
       {
@@ -120,13 +120,13 @@
       {
         "name": "novyse-linux-1.4.1-20261207.0-release.json",
         "size": 771,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261207.0/novyse-linux-1.4.1-20261207.0-release.json"
       },
       {
         "name": "novyse-linux-1.4.1-20261207.0.zip",
         "size": 38269963,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261207.0/novyse-linux-1.4.1-20261207.0.zip"
       },
       {
@@ -240,7 +240,7 @@
       {
         "name": "novyse-1.4.0-20261130.1-linux.tar.gz",
         "size": 36701643,
-        "download_count": 2,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-linux.tar.gz"
       },
       {
@@ -264,31 +264,31 @@
       {
         "name": "novyse-1.4.0-20261130.1-windows-portable.exe",
         "size": 35004284,
-        "download_count": 1,
+        "download_count": 2,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-portable.exe"
       },
       {
         "name": "novyse-1.4.0-20261130.1-windows-setup.exe",
         "size": 38567041,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-setup.exe"
       },
       {
         "name": "novyse-1.4.0-20261130.1-windows-setup.msi",
         "size": 53575680,
-        "download_count": 2,
+        "download_count": 3,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-1.4.0-20261130.1-windows-setup.msi"
       },
       {
         "name": "novyse-linux-1.4.0-20261130.1-release.json",
         "size": 771,
-        "download_count": 4,
+        "download_count": 5,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-linux-1.4.0-20261130.1-release.json"
       },
       {
         "name": "novyse-linux-1.4.0-20261130.1.zip",
         "size": 37284112,
-        "download_count": 3,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-linux-1.4.0-20261130.1.zip"
       },
       {
@@ -318,7 +318,7 @@
       {
         "name": "novyse-windows-1.4.0-20261130.1.zip",
         "size": 54674144,
-        "download_count": 6,
+        "download_count": 8,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.0-20261130.1/novyse-windows-1.4.0-20261130.1.zip"
       }
     ]
