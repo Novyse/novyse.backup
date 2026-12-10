@@ -1,5 +1,240 @@
 [
   {
+    "number": 386,
+    "title": "Audio Gain control",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-10T11:21:08Z",
+    "updated_at": "2026-12-10T11:22:21Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Allow users to boost or attenuate the audio signal level cleanly in decibels.",
+    "url": "https://github.com/Novyse/novyse/issues/386",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAWM2TA",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-10"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAWM2Xw",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-11"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 385,
+    "title": "High-Pass Filter",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-10T11:20:47Z",
+    "updated_at": "2026-12-10T11:22:21Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Filter out low-frequency rumble, desk vibrations, and vocal plosives below a configurable cutoff frequency.",
+    "url": "https://github.com/Novyse/novyse/issues/385",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAWM2Sw",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-10"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAWM2XQ",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-11"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 384,
+    "title": "Keyboard Suppression",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-10T11:19:28Z",
+    "updated_at": "2026-12-10T11:22:20Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Detect and attenuate sharp transient noises caused by keyboard typing without degrading speech clarity.",
+    "url": "https://github.com/Novyse/novyse/issues/384",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAWM2SQ",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-10"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAWM2XA",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-11"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 383,
+    "title": "Audio Expander",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-10T11:19:08Z",
+    "updated_at": "2026-12-10T11:22:20Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Gradually reduce the volume of quiet signals below the threshold for a smoother, more natural fade-out than a hard gate.",
+    "url": "https://github.com/Novyse/novyse/issues/383",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAWM2RQ",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-10"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAWM2WA",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-11"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
+    "number": 382,
+    "title": "Noise Gate",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-10T11:18:51Z",
+    "updated_at": "2026-12-10T11:22:14Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 0,
+    "body": "Mute or attenuate audio signals falling below a configurable decibel threshold to eliminate background hiss and ambient noise.",
+    "url": "https://github.com/Novyse/novyse/issues/382",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [
+      {
+        "issue_field_id": 30474187,
+        "node_id": "IFDV_kgDOAWM2Kw",
+        "data_type": "date",
+        "issue_field_name": "Start date",
+        "value": "2026-12-10"
+      },
+      {
+        "issue_field_id": 30474188,
+        "node_id": "IFDV_kgDOAWM2NQ",
+        "data_type": "date",
+        "issue_field_name": "Target date",
+        "value": "2026-12-11"
+      }
+    ],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": []
+  },
+  {
     "number": 381,
     "title": "Add Low Power mode",
     "state": "open",
@@ -2163,10 +2398,10 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-10-10T19:18:07Z",
-    "updated_at": "2026-11-30T10:24:39Z",
+    "updated_at": "2026-12-10T11:23:39Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
-    "comments_count": 3,
+    "comments_count": 1,
     "body": null,
     "url": "https://github.com/Novyse/novyse/issues/323",
     "parent": null,
@@ -2185,28 +2420,12 @@
     },
     "comments": [
       {
-        "id": 6165227975,
+        "id": 7584331516,
         "author": "SamueleOrazioDurante",
-        "created_at": "2026-10-14T09:28:10Z",
-        "updated_at": "2026-10-14T09:28:10Z",
-        "body": "Waiting for nativeapi fix",
-        "url": "https://github.com/Novyse/novyse/issues/323#issuecomment-6165227975"
-      },
-      {
-        "id": 6318606497,
-        "author": "SamueleOrazioDurante",
-        "created_at": "2026-10-21T14:31:30Z",
-        "updated_at": "2026-10-21T14:31:30Z",
-        "body": "Maybe fix, we dont know when but ok",
-        "url": "https://github.com/Novyse/novyse/issues/323#issuecomment-6318606497"
-      },
-      {
-        "id": 6582742165,
-        "author": "SamueleOrazioDurante",
-        "created_at": "2026-11-02T16:44:00Z",
-        "updated_at": "2026-11-02T16:44:00Z",
-        "body": "Waiting for nativeapi fix",
-        "url": "https://github.com/Novyse/novyse/issues/323#issuecomment-6582742165"
+        "created_at": "2026-12-10T11:23:17Z",
+        "updated_at": "2026-12-10T11:23:17Z",
+        "body": "https://github.com/libnativeapi/nativeapi/issues/79",
+        "url": "https://github.com/Novyse/novyse/issues/323#issuecomment-7584331516"
       }
     ]
   },
