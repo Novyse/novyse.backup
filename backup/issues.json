@@ -661,10 +661,10 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-29T14:21:35Z",
-    "updated_at": "2026-11-29T14:21:35Z",
+    "updated_at": "2026-12-19T09:54:22Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
-    "comments_count": 0,
+    "comments_count": 1,
     "body": "Ability to report a message and/or user",
     "url": "https://github.com/Novyse/novyse/issues/370",
     "parent": null,
@@ -681,7 +681,16 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "comments": []
+    "comments": [
+      {
+        "id": 7864967289,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-19T09:54:22Z",
+        "updated_at": "2026-12-19T09:54:22Z",
+        "body": "After #305 ",
+        "url": "https://github.com/Novyse/novyse/issues/370#issuecomment-7864967289"
+      }
+    ]
   },
   {
     "number": 369,
