@@ -1,5 +1,46 @@
 [
   {
+    "number": 387,
+    "title": "[Linux] Call stops playing audio locally: user stops hearing others while still connected",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-21T16:11:33Z",
+    "updated_at": "2026-12-21T16:12:38Z",
+    "closed_at": null,
+    "author": "SamueleOrazioDurante",
+    "comments_count": 1,
+    "body": "On Linux, the local user randomly stops hearing other participants during a call. The call stays connected, the speaking indicators for both sides keep working, and other apps still play audio normally. Changing the output device or leaving and rejoining the room restores audio. We do not have reliable reproduction steps; the issue appears sporadically.\n",
+    "url": "https://github.com/Novyse/novyse/issues/387",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": [
+      {
+        "id": 7918552463,
+        "author": "SamueleOrazioDurante",
+        "created_at": "2026-12-21T16:12:38Z",
+        "updated_at": "2026-12-21T16:12:38Z",
+        "body": "Reported symptoms:\n- Local playback stops: the user no longer hears remote participants.\n- The room stays connected; connection state and speaking indicators (local and remote) keep working.\n- Remote participants can still hear the local user.\n- Other applications continue playing audio.\n- Recovery: either changing the output device in Novyse or leaving and rejoining the room.\n- Audio goes through PipeWire and the Waveline mixer daemon: the app creates one `playStream` sink-input (`WEBRTC VoiceEngine`), which Waveline routes to the `waveline-ch-voice` sink; the microphone uses `recStream` on `waveline-mic`.\n\nWhat we tried and reverted:\n\n| Attempt | What it did | Result | Status |\n| --- | --- | --- | --- |\n| Linux default output fix (\"Fix B\") | Mapped the `default` output selection on Linux to the concrete system-default endpoint in `_resolvedOutputDeviceId` and the output routing layer, with test updates. | Tested with `systemctl --user restart wavelined.service`: PipeWire reattached the same sink-input to the recreated sink (Sink 157 → 3606) and audio returned on its own, with and without the change. It did not reproduce the bug. | Reverted |\n| Linux PulseAudio watcher helpers and tests | Added Linux audio watcher / PulseAudio helper files (`linux_audio_watch.dart`, `linux_pulse_audio*.dart`, related tests) during early exploration. | Not confirmed as the cause; not kept. | Removed |\n| Temporary diagnostic monitor | Script in `/tmp` that polled `pactl` every second, collected journal and kernel messages, and wrote full dumps on demand. | Used for the forced tests below; the bug did not occur spontaneously under it. | Removed after the tests (not in the repo) |\n\nWhat the temporary diagnostic monitor showed during forced tests:\n- Before tests (16:37:03–16:39:01, call active): `playStream #3445` was present on `waveline-ch-voice`, sink RUNNING, `cork=no`, `mute=no`, no `target.object`. Defaults were stable and no Waveline/PipeWire/WirePlumber errors appeared. No `recStream` was present in that snapshot.\n- `wireplumber.service` restart (16:39:01): `playStream #3445` stayed alive. For about one second it moved to sink `4294967295` (unassigned), then PipeWire reattached it to `waveline-ch-voice` by 16:39:03. Waveline rebuilt after the session manager restart and recreated `waveline-mic` (source 5651 → 8191). Audio recovered within about two seconds. WirePlumber restart does not kill the WebRTC stream.\n- `pipewire-pulse.service` restart (16:39:23): `playStream #3445` disappeared and was never recreated. `recStream` was also absent. The app stayed connected. Changing the output device could not help because no app audio stream existed at the PulseAudio level anymore. Audio returned only with a fresh app session at 16:44:34, which created `playStream #10552` at 16:44:41 and later `recStream #10872`. This matches the bug's symptom class: connected call, working indicators, no local audio, recovery only by recreating streams (rejoin/full restart).\n- `nmcli networking off; sleep 15; nmcli networking on` (16:45:05–16:45:23): the app saw offline, automatically left the call, auto-rejoined when the network returned (16:45:27 and 16:45:39), and recreated the streams (`playStream #11025` at 16:46:13, `recStream #10872`). Audio worked after rejoin. Network loss is therefore not the trigger; network reconnect recreates audio streams.\n- The `pactl subscribe` watcher lost its connection when `pipewire-pulse` restarted, but the one-second snapshots continued working.\n- The random failure did not occur spontaneously under monitoring, and no transition into the silent state was captured. If the bug was already active at 16:37, the PipeWire snapshot still looked normal: stream present, routed to `waveline-ch-voice`, RUNNING, unmuted, uncorked.\n\nCode observations:\n- In the flutter-webrtc fork's PulseAudio ADM (`audio_device_pulse_linux.cc`), the stream state callback only logs FAILED/TERMINATED and does not recreate or reconnect streams after a stream failure. `SetPlayoutDevice` returns -1 once playout is already initialized, and `FlutterMediaStream::SelectAudioOutput` calls `SetPlayoutDevice(i)`.\n- In Novyse, Linux output routing goes through `Hardware.instance.selectAudioOutput`. The app listens for `Hardware.instance.onDeviceChange` to re-apply output/input, but on Linux that event was never observed, so the device-change recovery path is effectively inert there.\n- `applyAudioOutputToTrack` only handles web; on desktop there is one playout stream per call.",
+        "url": "https://github.com/Novyse/novyse/issues/387#issuecomment-7918552463"
+      }
+    ]
+  },
+  {
     "number": 386,
     "title": "Audio Gain control",
     "state": "closed",
