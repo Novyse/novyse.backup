@@ -18,25 +18,25 @@
       {
         "name": "novyse-1.4.1-20261214.0-android-arm64-v8a.apk",
         "size": 75066450,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-android-arm64-v8a.apk"
       },
       {
         "name": "novyse-1.4.1-20261214.0-android-armeabi-v7a.apk",
         "size": 64677594,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-android-armeabi-v7a.apk"
       },
       {
         "name": "novyse-1.4.1-20261214.0-android-universal.apk",
         "size": 213137332,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-android-universal.apk"
       },
       {
         "name": "novyse-1.4.1-20261214.0-android-x86_64.apk",
         "size": 85994540,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-android-x86_64.apk"
       },
       {
@@ -48,13 +48,13 @@
       {
         "name": "novyse-1.4.1-20261214.0-linux.AppImage",
         "size": 38360256,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-linux.AppImage"
       },
       {
         "name": "novyse-1.4.1-20261214.0-linux.deb",
         "size": 29983104,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-linux.deb"
       },
       {
@@ -66,7 +66,7 @@
       {
         "name": "novyse-1.4.1-20261214.0-linux.rpm",
         "size": 26280428,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-linux.rpm"
       },
       {
@@ -84,7 +84,7 @@
       {
         "name": "novyse-1.4.1-20261214.0-macos.dmg",
         "size": 85676197,
-        "download_count": 6,
+        "download_count": 8,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-macos.dmg"
       },
       {
@@ -102,19 +102,19 @@
       {
         "name": "novyse-1.4.1-20261214.0-windows-portable.exe",
         "size": 35754514,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-windows-portable.exe"
       },
       {
         "name": "novyse-1.4.1-20261214.0-windows-setup.exe",
         "size": 39342028,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-windows-setup.exe"
       },
       {
         "name": "novyse-1.4.1-20261214.0-windows-setup.msi",
         "size": 54775808,
-        "download_count": 2,
+        "download_count": 4,
         "browser_download_url": "https://github.com/Novyse/novyse/releases/download/v1.4.1-20261214.0/novyse-1.4.1-20261214.0-windows-setup.msi"
       },
       {
