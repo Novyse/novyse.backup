@@ -1,5 +1,46 @@
 [
   {
+    "number": 391,
+    "title": "In-app txt viewer",
+    "state": "open",
+    "state_reason": null,
+    "is_pull_request": false,
+    "labels": [],
+    "assignees": [],
+    "milestone": null,
+    "created_at": "2026-12-31T15:37:11Z",
+    "updated_at": "2026-12-31T15:37:51Z",
+    "closed_at": null,
+    "author": "MatteoMagnani7",
+    "comments_count": 1,
+    "body": null,
+    "url": "https://github.com/Novyse/novyse/issues/391",
+    "parent": null,
+    "sub_issues_summary": {
+      "total": 0,
+      "completed": 0,
+      "percent_completed": 0
+    },
+    "sub_issues": [],
+    "issue_field_values": [],
+    "issue_dependencies": {
+      "blocked_by": 0,
+      "total_blocked_by": 0,
+      "blocking": 0,
+      "total_blocking": 0
+    },
+    "comments": [
+      {
+        "id": 8258417498,
+        "author": "MatteoMagnani7",
+        "created_at": "2026-12-31T15:37:51Z",
+        "updated_at": "2026-12-31T15:37:51Z",
+        "body": "first commit: eb1472069f3e226eb9f3876a1f4ef2b5f8030b95",
+        "url": "https://github.com/Novyse/novyse/issues/391#issuecomment-8258417498"
+      }
+    ]
+  },
+  {
     "number": 390,
     "title": "Reactions in comms",
     "state": "open",
@@ -477,10 +518,10 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-12-06T11:11:07Z",
-    "updated_at": "2026-12-06T11:11:07Z",
+    "updated_at": "2026-12-31T15:38:27Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
-    "comments_count": 0,
+    "comments_count": 1,
     "body": "Integrate a native in-app PDF viewer so users can read shared PDF documents without leaving the application. Tapping on a PDF attachment should open a dedicated viewer screen supporting smooth scrolling, pinch-to-zoom, and page navigation indicators.",
     "url": "https://github.com/Novyse/novyse/issues/378",
     "parent": null,
@@ -497,7 +538,16 @@
       "blocking": 0,
       "total_blocking": 0
     },
-    "comments": []
+    "comments": [
+      {
+        "id": 8258431951,
+        "author": "MatteoMagnani7",
+        "created_at": "2026-12-31T15:38:27Z",
+        "updated_at": "2026-12-31T15:38:27Z",
+        "body": "first commit: e01c830c84baa549d5f16176508be86b25130024",
+        "url": "https://github.com/Novyse/novyse/issues/378#issuecomment-8258431951"
+      }
+    ]
   },
   {
     "number": 377,
@@ -678,7 +728,7 @@
     "assignees": [],
     "milestone": null,
     "created_at": "2026-11-30T10:17:54Z",
-    "updated_at": "2026-12-07T14:27:53Z",
+    "updated_at": "2026-12-31T16:39:58Z",
     "closed_at": null,
     "author": "SamueleOrazioDurante",
     "comments_count": 1,
@@ -704,7 +754,7 @@
         "node_id": "IFDV_kgDOAT_H7A",
         "data_type": "date",
         "issue_field_name": "Target date",
-        "value": "2026-12-31"
+        "value": "2027-01-31"
       }
     ],
     "issue_dependencies": {
